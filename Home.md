@@ -11,6 +11,6 @@ This repository is used to keep the Berau Coal's ID card preview. There are seve
 * Transhipment Access Card.
 
 ## Project Directory
-`/asset` - keep logo, font and other assets.
-`/css` - css files, separated into different css files for each type.
-`index.html` - preview of ID Card.
+* `/asset` - keep logo, font and other assets.
+* `/css` - css files, separated into different css files for each type.
+* `index.html` - preview of ID Card.
