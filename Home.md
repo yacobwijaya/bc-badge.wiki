@@ -22,7 +22,7 @@ This repository is used to keep the Berau Coal's ID card preview. There are seve
 <div class="badge badge--id">
    <div class="badge__header">
        <div class="header__company">
-           <img src="asset/berau-logo.svg">
+           <img src="asset/berau-logo.svg"> ** Replace with company logo.
        </div>
        <div class="header__type">
           <div class="type__title">
@@ -34,12 +34,36 @@ This repository is used to keep the Berau Coal's ID card preview. There are seve
        </div>
     </div>
     <div class="badge__body">
-       <img class="user__picture" src="http://www.saparch.com/public/widget/1_widget_john-doe.png"> ** Replace with user Image
+       <img class="user__picture" src="http://www.saparch.com/public/widget/1_widget_john-doe.png"> ** Replace with user Image.
     </div>
     <div class="badge__footer">
        <h3 class="user__name">Heru Sukoco</h3> ** Replace with user name.
-       <p class="user__label">BMO1-123</p> ** Replace with NIK
+       <p class="user__label">BMO1-123</p> ** Replace with NIK.
        <p class="website">www.beraucoal.co.id</p>
+    </div>
+</div>
+```
+## Guest Card
+### Code
+```
+<div class="badge badge--guest">
+    <div class="badge__header">
+        <div class="header__company">
+            <img src="asset/berau-logo.svg"> ** Replace with company logo.
+        </div>
+        <div class="header__type">
+            <div class="type__title">
+                <p>ID CARD</p>
+            </div>
+        </div>
+    </div>
+    <div class="badge__body">
+        <p class="guest__company">PT. Nama Perusahaan</p> ** Replace with company name, or add "hidden" class to hide it.
+        <h3 class="guest__number guest__number--visitor">001</h3> ** Replace with 3 digits number.
+    </div>
+    <div class="badge__footer">
+        <p class="label">VISITOR</p> ** Replace with guest type, i.e.: Temporary Worker or Visitor.
+        <p class="website">www.beraucoal.co.id</p>
     </div>
 </div>
 ```
