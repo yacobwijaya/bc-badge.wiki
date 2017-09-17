@@ -17,6 +17,7 @@ This repository is used to keep the Berau Coal's ID card preview. There are seve
 
 # Badges
 ## ID Card
+### Code
 ```html
 <div class="badge badge--id">
    <div class="badge__header">
