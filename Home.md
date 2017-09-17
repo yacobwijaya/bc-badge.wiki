@@ -45,7 +45,7 @@ This repository is used to keep the Berau Coal's ID card preview. There are seve
 ```
 ## Guest Card
 ### Code
-```
+```html
 <div class="badge badge--guest">
     <div class="badge__header">
         <div class="header__company">
